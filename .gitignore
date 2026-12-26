@@ -1,0 +1,14 @@
+target/
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+nbproject/
+nb-configuration.xml
+nbactions*.xml
+.env
+application-local.properties
+.DS_Store
+Thumbs.db
